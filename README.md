@@ -1,5 +1,7 @@
 # Shrimpl Code Challenges
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Welcome to the **Shrimpl Code Challenges** repository.
 
 This repo hosts recurring programming challenges built around the Shrimpl language, covering data, APIs, ML, algorithms, and language features. New challenge sets are released throughout the year and are designed for all skill levels—from beginners to advanced Shrimpl contributors.
@@ -248,3 +250,7 @@ When contributing:
 ## License
 
 Unless otherwise noted in a subfolder, challenge content and sample code follow the main Shrimpl project licensing. See the root LICENSE of the Shrimpl organization or the corresponding license file in this repository.
+
+## License
+
+Licensed under the **MIT + NO CLAUDE License (`MITNC-1.0`, `SPDX-License-Identifier: LicenseRef-MITNC-1.0`)**. See [LICENSE](LICENSE).
